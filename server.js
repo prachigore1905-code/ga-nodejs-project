@@ -2,16 +2,17 @@ const express = require("express");
 
 const app = express();
 
-app.get("/", (req, res) => {
-    res.send(`
-        <h1>Welcome Prachi!</h1>
-        <h2>My Node.js Website is Running</h2>
-        <p>Deployed on AWS EC2</p>
-    `);
-});
+app.get("/", (req, res) => { res.send(
+<html>
+<head>
+<title>Prachi Website</title>
+</head>
+<body style="text-align:center; font-family:Arial; background:#e3f2fd; padding:100px;">
+<h1>Welcome Prachi!</h1>
+<h2>My First Node.js Website</h2>
+<p>Successfully deployed on AWS EC2.</p>
+</body>
+</html>
+); });
 
-const PORT = 3000;
-
-app.listen(PORT, "0.0.0.0", () => {
-    console.log(`Server running on port ${PORT}`);
-});
+app.listen(3000, "0.0.0.0", () => { console.log("Website running on port 3000"); });
